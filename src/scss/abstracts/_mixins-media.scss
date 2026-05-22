@@ -1,0 +1,57 @@
+@use "skin"as *;
+@use "variables"as *;
+
+
+@mixin lg-min() {
+  @media (min-width: calc($lg + 0.2px)) {
+    @content;
+  }
+}
+
+@mixin lg() {
+  @media (max-width:$lg) {
+    @content;
+  }
+}
+
+@mixin md-min() {
+  @media (min-width: calc($md + 0.2px)) {
+    @content;
+  }
+}
+
+@mixin md() {
+  @media (max-width:$md) {
+    @content;
+  }
+}
+
+@mixin sm-min() {
+  @media (min-width: calc($sm + 0.2px)) {
+    @content;
+  }
+}
+
+@mixin sm() {
+  @media (max-width:$sm) {
+    @content;
+  }
+}
+
+@mixin xl-min {
+  @media (#{$xl} <=width) {
+    @content;
+  }
+}
+
+@mixin xl {
+  @media (#{$xl} >=width) {
+    @content;
+  }
+}
+
+@mixin xl-lg {
+  @media (#{$xl} <=width <#{$xl}) {
+    @content;
+  }
+}

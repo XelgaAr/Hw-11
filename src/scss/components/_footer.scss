@@ -1,0 +1,20 @@
+@use "../abstracts" as *;
+
+.footer {
+  background-color: $color-primary;
+  color: $color-white;
+  padding-top: 44px;
+  padding-bottom: 50px;
+
+  &__title {
+  color: $color-white;
+  font-size: 1.3125rem;
+  font-weight: $font-medium;
+  margin-bottom: 7px;
+  }
+
+  &__description {
+  font-size: 0.8125rem;
+  }
+}
+

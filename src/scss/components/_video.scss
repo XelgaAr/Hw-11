@@ -1,0 +1,15 @@
+@use "../abstracts" as *;
+
+.video {
+  background-color: $color-gray-light;
+  padding-bottom: 76px;
+  margin-top: calc($gap-xl* -1);
+
+  &__iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+  aspect-ratio: 16/9;
+  }
+}

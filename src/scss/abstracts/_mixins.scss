@@ -1,0 +1,17 @@
+@use "skin"as *;
+@use "variables"as *;
+
+@mixin section() {
+  padding-top: 110px;
+  padding-bottom: 90px;
+  text-align: center;
+
+  &__title {
+    margin-bottom: 37px;
+  }
+
+  &__descriiption {
+    color: $color-secondary;
+    line-height: $line-height;
+  }
+}

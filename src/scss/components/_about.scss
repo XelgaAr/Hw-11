@@ -1,0 +1,8 @@
+@use "../abstracts"as *;
+
+.about {
+  background-color: $color-white;
+  @include section;
+
+
+}

@@ -1,0 +1,43 @@
+@use "../abstracts"as *;
+
+.experience {
+  background-color: $color-primary;
+
+  &__container {
+    display: flex;
+    flex-wrap: wrap;
+
+    @include lg() {
+      gap: 40px;
+      justify-content: center;
+    }
+  }
+
+  &-item {
+    color: $color-white;
+    display: flex;
+    padding-top: 95px;
+    padding-bottom: 95px;
+    align-items: end;
+    margin-right: 62px;
+
+    &__description {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &__picture {
+      order: -1;
+      margin-right: 20px;
+    }
+
+    &__value {
+      font-size: 1.4rem;
+    }
+  }
+
+  &-item:last-child {
+    margin-right: 0;
+  }
+
+}

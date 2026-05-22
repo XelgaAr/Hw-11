@@ -1,0 +1,25 @@
+@use "../abstracts"as *;
+
+.navbar {
+  margin-bottom: 151px;
+
+  &__link {
+    display: block;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: $letter-spacing;
+    padding: 0.5em 0.75em;
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 53px;
+    letter-spacing: calc($font-size / 10);
+  }
+
+  &__link--active {
+    font-weight: $font-medium;
+    color: $color-primary;
+  }
+}

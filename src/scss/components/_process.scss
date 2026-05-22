@@ -1,0 +1,18 @@
+@use "../abstracts"as *;
+
+.process {
+  background-color: $color-gray-light;
+  padding: 0;
+  @include section;
+
+
+  &__title {
+    padding-bottom: 38px;
+    padding-top: 90px;
+  }
+
+  &__descriiption {
+    padding-bottom: 88px;
+  }
+
+}
